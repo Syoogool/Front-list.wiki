@@ -1,0 +1,2 @@
+## Reference 
+- [从++[[]][+[]]+[+[]]==10?深入浅出弱类型JS的隐式转换](https://github.com/jawil/blog/issues/5)
