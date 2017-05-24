@@ -6,7 +6,7 @@
 - [html5shiv](https://github.com/aFarkas/html5shiv/)
 >This script is the defacto way to enable use of HTML5 sectioning elements in legacy Internet Explorer.
 
--[Modernizr](https://modernizr.com/)  Modernizr 其实已经内建了 html5shim 功能
+-  [Modernizr](https://modernizr.com/)  Modernizr 其实已经内建了 html5shim 功能
 >Modernizr tells you what HTML, CSS and JavaScript features the user’s browser has to offer.
 - [HTML5 HTML5 Logo PLEASE](http://html5please.com/)
 >帮助你查找相应的可使用的polyfills
