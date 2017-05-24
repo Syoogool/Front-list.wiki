@@ -18,9 +18,6 @@
 + 重置浏览器默认样式
 + 内置的样式辅助器  函数
 + css3
-``` javacript
-@import "compass/css3";  // 生成所有的css前缀
-```
 + sprite
 
 
