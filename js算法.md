@@ -136,3 +136,21 @@ function bouncer(arr) {
 
 bouncer([7, "ate", "", false, NaN, 9]);
 ```
+
+## 向数组插入一个值  返回其所处区间段（需要排序数组）
+
+> 这个题给我的感受就是思路重要  明白了其实就是找出插入的这个值在有序数组中的索引号就简单了
+
+```javascript
+unction getIndexToIns(arr, num) {
+  // Find my place in this sorted array.
+     arr.push(num);
+     var sortFuc = function(a,b) {return a - b ;};
+  console.log(arr);
+      
+  return arr.sort(sortFuc).indexOf(num);
+}
+
+getIndexToIns([3, 10, 5], 3);    //  should return 0
+getIndexToIns([2, 5, 10], 15);   //  should return 3.
+```
