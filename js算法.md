@@ -117,3 +117,22 @@ function mutation(arr) {
 
 mutation(["hello", "hey"]);
 ```
+
+## 过滤数组中的"假值"元素 ("",0,false,NaN,undefined,null)
+
+```javascript
+function bouncer(arr) {
+  // 注意： 特别是NaN最好利用与自身不相等的特性判断
+  
+  var checkArr = ["", false, null, 0, undefined];
+  var newArr= [];
+  arr.filter(function(item, index, arr) {
+     if( checkArr.indexOf(item) === -1 && (item === item) ) {
+       newArr.push(item);
+     }
+  });
+  return newArr;
+}
+
+bouncer([7, "ate", "", false, NaN, 9]);
+```
