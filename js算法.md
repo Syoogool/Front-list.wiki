@@ -14,3 +14,24 @@ function findLongestWord(str) {
 
 findLongestWord("The quick brown fox jumped over the lazy dog");
 ```
+
+##  每个单词的首字母大写  其他小写
+```javascript 
+function titleCase(str) {
+  var arr = str.split(' ');
+  var newStr = '';
+  for (var i = 0; i < arr.length; i++) {
+    var strUpper = arr[i].slice(0,1).toUpperCase();
+    var strLower = arr[i].slice(1).toLowerCase();
+    if (i < arr.length-1) {
+      newStr += strUpper + strLower + " ";
+    } else {
+      newStr += strUpper + strLower;
+    }
+    
+  }
+  return newStr;
+}
+
+titleCase("I'm a little tea pot");
+```
