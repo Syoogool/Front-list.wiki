@@ -97,3 +97,23 @@ function chunkArrayInGroups(arr, size) {
 chunkArrayInGroups(["a", "b", "c", "d"], 2);
 ```
 
+
+## 判断一个字符串中的字母是否都在另外一个字符串中（不管大小写）
+
+```javascript
+function mutation(arr) {
+  //  格式化字符串大小写
+  var str = arr[0].toLowerCase(),
+      substr = arr[1].toLowerCase();
+     var result = true;
+      console.log(str,substr);
+  for (var i = 0; i < substr.length; i++) {
+    // 每次循环判断结果的叠加： 有假则假，全部为真才真
+    result = str.indexOf(substr.charAt(i)) !== -1 && result;
+
+  }
+  return result;
+}
+
+mutation(["hello", "hey"]);
+```
