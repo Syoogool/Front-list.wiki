@@ -154,3 +154,26 @@ function getIndexToIns(arr, num) {
 getIndexToIns([3, 10, 5], 3);    //  should return 0
 getIndexToIns([2, 5, 10], 15);   //  should return 3.
 ```
+
+## 返回两个数组中非共同拥有的元素 
+
+```javascript
+function diffArray(arr1, arr2) {
+  var newArr = [];
+  // arr1元素若不在arr2中，添加到新数组，同理arr2 返回新数组.
+  arr1.filter(function(item, index, arr1) {
+    if ( arr2.indexOf(item) === -1) {
+      newArr.push(item);
+    }
+  });
+  arr2.filter(function(item, index, arr2) {
+    if ( arr1.indexOf(item) === -1) {
+      newArr.push(item);
+    }
+  });
+  
+  return newArr;
+}
+
+diffArray([1, 2, 3, 5], [1, 2, 3, 4, 5]);
+```
