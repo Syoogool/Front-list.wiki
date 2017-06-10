@@ -48,3 +48,52 @@ function largestOfFour(arr) {
 
 largestOfFour([[4, 5, 1, 3], [13, 27, 18, 26], [32, 35, 37, 39], [1000, 1001, 857, 1]]);
 ```
+
+## 检测某个单词是否以某个substr结尾
+```javascript
+function confirmEnding(str, target) {
+  // "Never give up and good luck will find you."
+  // -- Falcor
+  var strLen = str.length,
+      targetLen = target.length;
+  if (str.slice(strLen - targetLen) === target ) {
+    return true;
+  } else {
+    return false;
+  }
+  
+}
+
+confirmEnding("Bastian", "n");
+```
+
+## 重复多遍输出一个单词
+
+```javascript
+function repeatStringNumTimes(str, num) {
+  // repeat after me
+  var newArr ='';
+  for (var i = 0; i < num; i++) {
+    newArr += str;
+  }
+  return newArr;
+}
+
+repeatStringNumTimes("abc", 3);
+```
+
+## 把数组拆分成多个数组
+```javascript
+function chunkArrayInGroups(arr, size) {
+  // Break it up.
+  var result = [],
+      len = Math.ceil(arr.length / size);
+     for (var i = 0; i < len; i++) {
+       result.push(arr.slice(size * i, size * (i + 1) ));
+     }
+  return result;
+}
+
+chunkArrayInGroups(["a", "b", "c", "d"], 2);
+```
+
