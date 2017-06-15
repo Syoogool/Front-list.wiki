@@ -203,3 +203,14 @@ function duplicates(arr) {
 duplicates([1, 2, 4, 4, 3, 3, 1, 5, 3]).sort()
 ```
 > 还有一个思路是不用排序的： 用filter 刷选出 item 的index  不等于自身的index的元素   并且加入之前没有加入过的新数组
+
+
+## 不定参数函数个参数之和
+```javascript
+function useArguments() {
+  return Array.prototype.slice.call(arguments).reduce(function(prev, cur, index, arr) {
+      return prev + cur;
+  })
+}
+```
+
