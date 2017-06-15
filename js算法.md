@@ -176,4 +176,29 @@ function diffArray(arr1, arr2) {
 }
 
 diffArray([1, 2, 3, 5], [1, 2, 3, 4, 5]);
+
+```
+
+## 找出数组中重复的元素
+
+```javascript
+function duplicates(arr) {
+    function sort(a,b) {
+        return a - b;
+    }
+   var newArr = arr.sort(sort),
+       result = [];
+    // 思路通过map  比较有序数组的前后两项是否相等  如果相等 把没在result数组中的加入数组
+    newArr.map(function(item, index, arr) {
+        if (item === arr[index +1]) {
+             if ( result.indexOf(item) === -1) {
+                 result.push(item);
+             }
+        }
+    });
+    return result;
+    
+}
+
+duplicates([1, 2, 4, 4, 3, 3, 1, 5, 3]).sort()
 ```
